@@ -1,4 +1,4 @@
-Hola 👋 Mi nombre es Eri Vera - <a href="https://cvera.netlify.app">cvera.app</a>
+Hola 👋 Mi nombre es Eri Vera 
 =========================
 
 Web Developer
